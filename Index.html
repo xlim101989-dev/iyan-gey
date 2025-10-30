@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Toko Suka Maju</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">           
+
+<link rel="stylesheet" href="style.css">
+
+
+  <style>
+    .jumbotron img{
+        width: 250px; 
+        height: 250px;
+    }
+    .card img{
+height: 180px;
+object-fit: cover;
+    }
+  marquee {
+  background: linear-gradient(to right, #ec9e9e, #e6989d);
+  color: #ffffff(255, 255, 255);
+  padding: 10px 0;
+  font-size: 1.1rem;
+}
+.card-body{
+  text-align: center;
+}
+#about{
+  padding: 60px 0;
+}
+#about h2{
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+#about p{
+  font-size: 1.1rem;
+}
+
+  </style>
+</head>
+<link rel="stylesheet" href="style.css">
+   <nav class="navbar navbar-expand-lg fixed-top shadow-sm navbar-dark"
+     style="background: linear-gradient(to right, #ed9eab, #edb1b1);">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="img/logo.png" alt="Logo Toko" width="60" class="me-2" style="border-radius: 50%; object-fit: cover;" />
+        <span>Toko Suka Maju</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#Home">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#About">Tentang Kami</a>
+        </li>
+      <li class="nav-item">
+          <a class="nav-link" href="#contact">Kontak</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="Categori" role="button" data-bs-toggle="dropdown" id="Kategoridropdown" aria-expanded="false">
+            Kategori Produk
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="Kategoridropdown" > 
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="Semua">Semua Produk</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="lip">Nike</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="eyes">Adidas</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="cheek">Puma</a></li>
+            <li><a class="dropdown-item kategori-item" href="#" data-kategori="skin">New Balance</a> </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</html>
+
+<!--jumbotron-->
+<section class="jumbotron text-center mt-5">
+  <img src="img/logo.png" alt="Yeppeo Store" style="width: 40%; height: auto;">
+</section>
+
+<!--textjalan-->
+<div class="marquee">
+  <marquee behavior="" direction="">Halo! Selamat datang di Toko Sepatu Branded Toko Suka Maju. Kami punya banyak pilihan kosmetik berkualitas dengan harga terbaik. Selamat berbelanja</marquee>
+<head>
+</h1>
+</div>
+
+<head>
+
+<!--Produk-->
+<link rel="stylesheet" href="style.css">
+<section id="kategori" class="bg-light pb-5 pt-4">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <div class="col">
+        <h2>Produk Kami</h2>
+      </div>
+    </div>
+
+    <div class="row g-4" id="produk-list">
+      <!-- Contoh Produk1-->
+      <div class="col-md-3 produk" data-kategori="lip">
+        <div class="card shadow-sm border-0">
+          <img src="img/Air-Jordan-1-Mid-Legend-Blue-FZ2142-114.jpg" alt="lipstick" class="card-img-top rounded-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 Mid Blue Legend</h5>
+            <p class="text-muted mb-2">Rp 800.000,00</p>
+             <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh2 Produk -->
+      <div class="col-md-3 produk" data-kategori="lip">
+        <div class="card shadow-sm border-0">
+          <img src="img/download (3).jpg" alt="lipstick" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 High Royal Toe</h5>
+            <p class="text-muted mb-2">Rp 800.000,00</p>
+              <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+<!-- Contoh3 Produk -->
+      <div class="col-md-3 produk" data-kategori="lip">
+        <div class="card shadow-sm border-0">
+          <img src="img/Jordan-1-High-OG-Cement-True-Blue-GS-1.webp" alt="lipstick" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 High Cement True</h5>
+            <p class="text-muted mb-2">Rp 800.000,00</p>
+              <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh4 Produk -->
+      <div class="col-md-3 produk" data-kategori="lip">
+        <div class="card shadow-sm border-0">
+          <img src="img/images.jpg" alt="lipstick" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 High Retro OG</h5>
+            <p class="text-muted mb-2">Rp 800.000,00</p>
+              <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh5 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/jordan-brand-air-jordan-1-high-og-royal-reimagined-dz5485-042-654e3d73b23fe.webp" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 High OG Royal Reimagined</h5>
+            <p class="text-muted mb-2">Rp 750.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh6 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/Jordan_DQ8426_20061_M026.webp" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 Mid-DTLR</h5>
+            <p class="text-muted mb-2">Rp 700.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh7 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/553558-066-1.webp" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 Low "Alternate Bred Toe</h5>
+            <p class="text-muted mb-2">Rp 700.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh8 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/True-to-Sole-AirJordan1HighOGRebellionaire-555088-036-01_1000x600.webp" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 High Rebellionaire</h5>
+            <p class="text-muted mb-2">Rp 800.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh9 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/images (1).jpg" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jordan 1 Retro High Varsity Red</h5>
+            <p class="text-muted mb-2">Rp 640.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh10 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/Adidas Spezial.jpg" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Adidas Spezial</h5>
+            <p class="text-muted mb-2">Rp 730.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh11 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/Adidas Indie Casual.webp" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Adidas Indie Casual</h5>
+            <p class="text-muted mb-2">Rp 600.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh12 Produk -->
+      <div class="col-md-3 produk" data-kategori="eyes">
+        <div class="card shadow-sm border-0">
+          <img src="img/ADIDAS 72 SI.webp" alt="Eyeliner & Shadow" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Adidas 72 Rs</h5>
+            <p class="text-muted mb-2">Rp 600.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+<!-- Contoh13 Produk -->
+      <div class="col-md-3 produk" data-kategori="cheek">
+        <div class="card shadow-sm border-0">
+          <img src="img/Adidas SL 72.png" alt="Blushon" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Adidas SL 72 OG</h5>
+            <p class="text-muted mb-2">Rp 450.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+<!-- Contoh13 Produk -->
+      <div class="col-md-3 produk" data-kategori="cheek">
+        <div class="card shadow-sm border-0">
+          <img src="img/SPeedcat REd white.jpg" alt="Blushon" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Puma Speedcat Red White</h5>
+            <p class="text-muted mb-2">Rp 400.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh14 Produk -->
+      <div class="col-md-3 produk" data-kategori="cheek">
+        <div class="card shadow-sm border-0">
+          <img src="img/images (2).jpg" alt="Blushon" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Puma RBD Game</h5>
+            <p class="text-muted mb-2">Rp 400.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh15 Produk -->
+      <div class="col-md-3 produk" data-kategori="cheek">
+        <div class="card shadow-sm border-0">
+          <img src="img/37260203-1.jpg" alt="Blushon" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Puma X-ray Blue Palace</h5>
+            <p class="text-muted mb-2">Rp 400.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh16 Produk -->
+      <div class="col-md-3 produk" data-kategori="skin">
+        <div class="card shadow-sm border-0">
+          <img src="img/SP Og.webp" alt="skincare" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Speedcat OG</h5>
+            <p class="text-muted mb-2">Rp 850.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+<!-- Contoh16 Produk -->
+      <div class="col-md-3 produk" data-kategori="skin">
+        <div class="card shadow-sm border-0">
+          <img src="img/316ce734c879d689dafb12f5352cb22f.jpg" alt="skincare" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Puma Smash Leather</h5>
+            <p class="text-muted mb-2">Rp 850.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+
+<!-- Contoh18 Produk -->
+      <div class="col-md-3 produk" data-kategori="skin">
+        <div class="card shadow-sm border-0">
+          <img src="img/images (3).jpg" alt="skincare" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">New Balance 997</h5>
+            <p class="text-muted mb-2">Rp 800.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+<!-- Contoh19 Produk -->
+      <div class="col-md-3 produk" data-kategori="skin">
+        <div class="card shadow-sm border-0">
+          <img src="img/37846901-1 (1).jpg" alt="skincare" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Wmns Foreverrun Nitro Pink</h5>
+            <p class="text-muted mb-2">Rp 900.000,00</p>
+            <a href="https://wa.me/6282176467647?text=Halo%20saya%20mau%20pesan%20Dior%20Shade%20351"
+   style="display:inline-block; background-color:#ffb6c1; color:white; padding:8px 16px; border-radius:20px; text-decoration:none; font-weight:bold;">
+  Pesan Via WhatsApp
+</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</head>
+
+<!--Tentang Kami-->
+<section id="About" class="bg-white">
+  <div class="container text-center">
+    <h2>Tentang Kami</h2>
+    <p class="mt-3">
+      <strong>Yeppeo Shop</strong> hadir sebagai tempat terbaik untuk memenuhi semua kebutuhan kecantikan dan gaya hidup wanita.
+Kami menyediakan berbagai pilihan kosmetik, skincare, pakaian trendi, sepatu, aksesori seperti anting, gelang, hingga dress elegan — semuanya dirancang untuk membuat kamu tampil lebih percaya diri dan memancarkan pesona alami setiap hari.
+  Karena bagi kami, cantik itu bukan sekadar penampil  an, tapi juga rasa percaya diri yang terpancar dari dalam.
+      <strong>Yeppeo Shop</strong>
+    </p>
+
+  </div>
+</section>
+
+<!--Footer-->
+<footer class="bg-Primary text-White text-center p-3">
+  <p>
+    @ 2025 Yeppeo Shop | Dibuat Oleh
+    <i class="fa-solid fa-heart text-Warning">
+      <a href="https://www.instagram.com/chloexire/" class="Text-Warning fw-bold">Gracia Sihombing</a>
+    </i>
+  </p>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script>
+      const kategoriLinks = document.querySelectorAll(".kategori-item");
+      const products = document.querySelectorAll(".produk");
+      kategoriLinks.forEach((link) => {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          const kategori = this.dataset.kategori;
+          products.forEach((product) => {
+            if (kategori == "semua" || product.dataset.kategori === kategori) {
+              product.style.display = "block";
+            } else {
+              product.style.display = "none";
+            }
+            document.getElementById("kategori").scrollIntoView({
+              behavior: "smooth",
+            });
+          });
+        });
+      });
+
+      const pesanBtns = document.querySelectorAll(".pesan-btn");
+      pesanBtns.forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const card = this.closest(".card-body");
+          const nama = card.querySelector(".nama-produk").innerText;
+          const harga = card.querySelector(".harga-produk").innerText;
+          const nomorWA = "6285240642632";
+          const pesan = 'Halo, saya tertarik membeli ${nama} dengan harga *${harga}. Apakah masih tersedia?';
+          const url = https;//wa.me/${nomorWA}?text=${encodeURIComponent(pesan)};
+          window.open(url, "_blank");
+        });
+      });
+    
+    </script>
+
+
+  </script>
+  </body>
+</shtml>
